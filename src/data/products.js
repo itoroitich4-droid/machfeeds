@@ -1,6 +1,30 @@
-import { px } from './images'
+import dairyMealImage from '../assets/dairymeal.png'
+import layersMashImage from '../assets/layersmash.png'
+import growersMashImage from '../assets/growersmash.png'
+import chickMashImage from '../assets/chickmash.png'
+import broilersStarterImage from '../assets/broilerstarter.png'
+import broilersFinisherImage from '../assets/broilersfinisher.png'
+import sowAndWeanerStarterImage from '../assets/sow&weanerstarter.png'
+import pigFinisherImage from '../assets/pigfinisher.png'
+import dogMealImage from '../assets/dogmeal.png'
+import machRabbitImage from '../assets/machrabbit.png'
+import machSamakiImage from '../assets/machsamaki.png'
+import sheepAndGoatImage from '../assets/sheepandgoatcomplete.png'
 
-const IDS = {"dairy-meal-high-yield": 4910809, "layers-mash-complete-meal": 19972937, "growers-mash": 27083552, "chick-mash": 30327614, "broilers-starter": 29863325, "broilers-finisher": 2253583, "sow-and-weaner-starter": 4956944, "pig-finisher": 4636983, "dog-meal": 8434670, "mach-rabbit": 4001296, "mach-samaki": 3947869, "sheep-and-goat-complete-meal": 8807304}
+const productImages = {
+  'dairy-meal-high-yield': dairyMealImage,
+  'layers-mash-complete-meal': layersMashImage,
+  'growers-mash': growersMashImage,
+  'chick-mash': chickMashImage,
+  'broilers-starter': broilersStarterImage,
+  'broilers-finisher': broilersFinisherImage,
+  'sow-and-weaner-starter': sowAndWeanerStarterImage,
+  'pig-finisher': pigFinisherImage,
+  'dog-meal': dogMealImage,
+  'mach-rabbit': machRabbitImage,
+  'mach-samaki': machSamakiImage,
+  'sheep-and-goat-complete-meal': sheepAndGoatImage,
+}
 
 export const productCategories = [
   { name: 'Dairy Feed', emoji: '🐄', tone: 'blue' },
@@ -12,7 +36,7 @@ export const productCategories = [
   { name: 'Sheep and Goat Feed', emoji: '🐐', tone: 'sand' },
 ]
 
-const p = (name, category, slug, description, detail) => ({ name, category, slug, description, ...detail, image: px(IDS[slug]) })
+const p = (name, category, slug, description, detail) => ({ name, category, slug, description, ...detail, image: productImages[slug] })
 
 // `description` is the short blurb used on cards; `overview`, `highlights`, `suitableFor`
 // and `feedingNotes` are the detailed copy shown on each product's page.

@@ -5,7 +5,7 @@ import Logo from './Logo'
  * Photo frame. Loads `src` (a URL); if it is missing or fails to load,
  * falls back to a branded gingham placeholder with the logo.
  */
-export default function ItemImage({ src, alt, emoji = '🌾', tone = 'sand', className = '', ratio = 'aspect-[4/3]', bar = true }) {
+export default function ItemImage({ src, alt, emoji = '🌾', tone = 'sand', className = '', ratio = 'aspect-[4/3]', bar = true, fit = 'cover' }) {
   const [failed, setFailed] = useState(false)
   const showPhoto = src && !failed
 
@@ -19,7 +19,7 @@ export default function ItemImage({ src, alt, emoji = '🌾', tone = 'sand', cla
           decoding="async"
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
-          className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+          className={`h-full w-full ${fit === 'contain' ? 'object-contain' : 'object-cover'} transition duration-700 group-hover:scale-105`}
         />
       ) : (
         <div className={`gingham relative flex h-full w-full items-center justify-center tone-${tone}`} role="img" aria-label={alt}>

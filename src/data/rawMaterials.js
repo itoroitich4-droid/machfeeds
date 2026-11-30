@@ -1,11 +1,33 @@
-import { slugify, px } from './images'
+import omenaImage from '../assets/omena.png'
+import cottonseedImage from '../assets/cottonseed.png'
+import sunflowerImage from '../assets/sunflower.png'
+import maizeGermImage from '../assets/maizegerm.png'
+import soybeanMealImage from '../assets/soybean.png'
+import wheatBranImage from '../assets/wheatbran.png'
+import molassesImage from '../assets/molasses.png'
+import canolaMealImage from '../assets/canolameal.png'
+import copraMealImage from '../assets/coprameal.png'
+import { slugify } from './images'
 
-const IDS = {omena: 11932015, 'cottonseed-cake': 2889370, 'sunflower-cake': 5425020, 'maize-germ': 60507, 'soybean-meal': 31226914, 'wheat-bran-and-pollard': 6412634, molasses: 4480158, 'canola-meal': 17031636, 'copra-meal': 7248420}
+const materialImages = {
+  omena: omenaImage,
+  'cottonseed-cake': cottonseedImage,
+  'sunflower-cake': sunflowerImage,
+  'maize-germ': maizeGermImage,
+  'soybean-meal': soybeanMealImage,
+  'wheat-bran-and-pollard': wheatBranImage,
+  molasses: molassesImage,
+  'canola-meal': canolaMealImage,
+  'copra-meal': copraMealImage,
+}
 
 // `description` is the short blurb shown on cards. The other fields appear on each
 // material's detail page. Nutrient figures are typical industry ranges only; they vary
 // by source, processing and batch, so exact specifications are confirmed with our team.
-const m = (name, emoji, tone, description, detail) => ({ name, slug: slugify(name), image: px(IDS[slugify(name)]), emoji, tone, description, ...detail })
+const m = (name, emoji, tone, description, detail) => {
+  const slug = slugify(name)
+  return { name, slug, image: materialImages[slug], emoji, tone, description, ...detail }
+}
 
 export const materials = [
   m('Omena', '🐟', 'blue',

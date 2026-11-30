@@ -38,7 +38,7 @@ function Navbar() {
         <Link to="/" className="flex items-center gap-3" onClick={() => setMenuOpen(false)}>
           <Logo className="h-12" />
           <div className="leading-none">
-            <p className="font-display text-xl font-bold tracking-tight text-forest-900">Mach Feeds</p>
+            <p className="font-display text-xl font-bold tracking-tight text-forest-900">Mach Feeds Limited</p>
             <p className="mt-1 text-[10px] font-semibold uppercase tracking-[0.22em] text-muted">Quality Animal Nutrition</p>
           </div>
         </Link>

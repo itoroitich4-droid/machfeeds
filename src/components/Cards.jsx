@@ -12,7 +12,7 @@ export function ProductCard({ product }) {
     <article className={cardBase}>
       <Link to={`/products/${product.slug}`} className="flex flex-1 flex-col" aria-label={product.name}>
         <div className="relative">
-          <ItemImage src={product.image} alt={product.name} emoji={meta.emoji} tone={meta.tone} />
+          <ItemImage src={product.image} alt={product.name} emoji={meta.emoji} tone={meta.tone} fit="cover" />
           <span className="absolute left-4 top-4 rounded-full bg-forest-900/90 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur">
             {product.category}
           </span>
@@ -40,7 +40,7 @@ export function MaterialCard({ material }) {
       aria-label={`View details for ${material.name}`}
       className="group relative block overflow-hidden rounded-2xl shadow-md transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl"
     >
-      <ItemImage src={material.image} alt={material.name} emoji={material.emoji} tone={material.tone} ratio="aspect-[4/5]" bar={false} />
+      <ItemImage src={material.image} alt={material.name} emoji={material.emoji} tone={material.tone} ratio="aspect-[4/5]" bar={false} fit="cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-forest-950 via-forest-950/55 to-transparent" />
       <div className="absolute inset-x-0 bottom-0 p-6 text-white">
         <h3 className="mb-2 text-2xl font-semibold">{material.name}</h3>
