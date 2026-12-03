@@ -6,13 +6,26 @@ import { categoryMeta } from '../data/products'
 const cardBase =
   'group flex flex-col overflow-hidden rounded-2xl border border-sand-deep/70 bg-white shadow-[0_2px_12px_rgba(7,37,22,0.06)] transition duration-300 hover:-translate-y-1.5 hover:border-forest-700/30 hover:shadow-[0_18px_40px_rgba(7,37,22,0.15)]'
 
+const productImageRatios = {
+  'dairy-meal-high-yield': 'aspect-[884/1146]',
+  'sow-and-weaner-starter': 'aspect-[600/703]',
+  'mach-samaki': 'aspect-[1158/1358]',
+}
+
 export function ProductCard({ product }) {
   const meta = categoryMeta(product.category)
   return (
-    <article className={cardBase}>
+    <article className={`${cardBase} w-full max-w-[320px] justify-self-center`}>
       <Link to={`/products/${product.slug}`} className="flex flex-1 flex-col" aria-label={product.name}>
         <div className="relative">
-          <ItemImage src={product.image} alt={product.name} emoji={meta.emoji} tone={meta.tone} fit="cover" />
+          <ItemImage
+            src={product.image}
+            alt={product.name}
+            emoji={meta.emoji}
+            tone={meta.tone}
+            fit="contain"
+            ratio={productImageRatios[product.slug] || 'aspect-[2/3]'}
+          />
           <span className="absolute left-4 top-4 rounded-full bg-forest-900/90 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white backdrop-blur">
             {product.category}
           </span>

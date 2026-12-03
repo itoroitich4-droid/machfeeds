@@ -35,7 +35,7 @@ function Products() {
             <span className="ml-auto text-sm text-muted">{shown.length} product{shown.length !== 1 && 's'}</span>
           </div>
 
-          <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {shown.map((product) => (
               <ProductCard key={product.slug} product={product} />
             ))}

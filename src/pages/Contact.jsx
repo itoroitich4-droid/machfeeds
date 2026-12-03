@@ -27,7 +27,7 @@ function Contact() {
     )
 
     window.location.href =
-      `mailto:info@machfeeds.com?subject=${subject}&body=${body}`
+      `mailto:Machfeeds17@yahoo.com?subject=${subject}&body=${body}`
   }
 
   return (
@@ -70,10 +70,10 @@ function Contact() {
                 <div>
                   <h3 className="font-bold text-forest-900">Email</h3>
                   <a
-                    href="mailto:info@machfeeds.com"
+                    href="mailto:Machfeeds17@yahoo.com"
                     className="text-muted hover:text-forest-700"
                   >
-                    info@machfeeds.com
+                    Machfeeds17@yahoo.com
                   </a>
                 </div>
               </div>

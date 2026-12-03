@@ -19,7 +19,7 @@ export default function ItemImage({ src, alt, emoji = '🌾', tone = 'sand', cla
           decoding="async"
           referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
-          className={`h-full w-full ${fit === 'contain' ? 'object-contain' : 'object-cover'} transition duration-700 group-hover:scale-105`}
+          className={`h-full w-full ${fit === 'contain' ? 'object-contain' : 'object-cover transition duration-700 group-hover:scale-105'}`}
         />
       ) : (
         <div className={`gingham relative flex h-full w-full items-center justify-center tone-${tone}`} role="img" aria-label={alt}>

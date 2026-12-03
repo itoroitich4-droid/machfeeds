@@ -9,13 +9,18 @@ import { heroSlides } from '../data/images'
 import { products, productCategories } from '../data/products'
 import { services } from '../data/services'
 import { materials } from '../data/rawMaterials'
+import dairyFeedsImage from '../assets/dairyfeeds1.jpeg'
+import fishFeedsImage from '../assets/fishfeeds.jpeg'
+import pigFeedsImage from '../assets/pigfeeds.jpeg'
+import poultryFeedsImage from '../assets/poultryfeeds.jpeg'
+import sheepFeedsImage from '../assets/sheepfeeds.jpeg'
 
 const bento = [
-  { name: 'Dairy Feed', label: 'Dairy Feeds', description: 'Support healthy dairy animals and milk production.', span: 'lg:col-span-2 lg:row-span-2', ratio: 'h-full min-h-[320px]' },
-  { name: 'Poultry Feed', label: 'Poultry Feeds', description: 'Growth and egg production.', span: '', ratio: 'h-full min-h-[200px]' },
-  { name: 'Pig Feed', label: 'Pig Feeds', description: 'Every stage of production.', span: '', ratio: 'h-full min-h-[200px]' },
-  { name: 'Fish Feed', label: 'Fish Feeds', description: 'Fish growth and productivity.', span: '', ratio: 'h-full min-h-[200px]' },
-  { name: 'Sheep and Goat Feed', label: 'Sheep & Goat', description: 'Complete meals for small ruminants.', span: '', ratio: 'h-full min-h-[200px]' },
+  { name: 'Dairy Feed', label: 'Dairy Feeds', description: 'Support healthy dairy animals and milk production.', image: dairyFeedsImage, span: 'lg:col-span-2 lg:row-span-2', ratio: 'h-full min-h-[320px]' },
+  { name: 'Poultry Feed', label: 'Poultry Feeds', description: 'Growth and egg production.', image: poultryFeedsImage, span: '', ratio: 'h-full min-h-[200px]' },
+  { name: 'Pig Feed', label: 'Pig Feeds', description: 'Every stage of production.', image: pigFeedsImage, span: '', ratio: 'h-full min-h-[200px]' },
+  { name: 'Fish Feed', label: 'Fish Feeds', description: 'Fish growth and productivity.', image: fishFeedsImage, span: '', ratio: 'h-full min-h-[200px]' },
+  { name: 'Sheep and Goat Feed', label: 'Sheep & Goat', description: 'Complete meals for small ruminants.', image: sheepFeedsImage, span: '', ratio: 'h-full min-h-[200px]' },
 ]
 
 const reasons = [
@@ -122,10 +127,9 @@ function Home() {
           <div className="grid auto-rows-[220px] gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {bento.map((c) => {
               const meta = productCategories.find((x) => x.name === c.name)
-              const first = products.find((p) => p.category === c.name)
               return (
                 <Link key={c.name} to="/products" className={`group relative block overflow-hidden rounded-2xl shadow-md transition duration-300 hover:shadow-2xl ${c.span}`}>
-                  <ItemImage src={first?.image} alt={c.label} emoji={meta.emoji} tone={meta.tone} ratio="h-full w-full" bar={false} />
+                  <ItemImage src={c.image} alt={c.label} emoji={meta.emoji} tone={meta.tone} ratio="h-full w-full" bar={false} />
                   <div className="absolute inset-0 bg-gradient-to-t from-forest-950/90 via-forest-950/30 to-transparent" />
                   <div className="absolute inset-x-0 bottom-0 p-6 text-white">
                     <h3 className="mb-1 text-2xl font-semibold">{c.label}</h3>

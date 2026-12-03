@@ -56,7 +56,7 @@ function Footer() {
             </li>
             <li className="flex items-center gap-3">
               <Mail size={19} className="shrink-0 text-[#f2cf7a]" />
-              <a href="mailto:info@machfeeds.com" className="hover:text-white">info@machfeeds.com</a>
+              <a href="mailto:Machfeeds17@yahoo.com" className="hover:text-white">Machfeeds17@yahoo.com</a>
             </li>
           </ul>
         </div>

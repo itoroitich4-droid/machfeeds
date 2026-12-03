@@ -1,10 +1,10 @@
-import dairyMealImage from '../assets/dairymeal.png'
+import dairyHighYieldImage from '../assets/dairyhighyielders.jpeg'
 import layersMashImage from '../assets/layersmash.png'
 import growersMashImage from '../assets/growersmash.png'
 import chickMashImage from '../assets/chickmash.png'
 import broilersStarterImage from '../assets/broilerstarter.png'
 import broilersFinisherImage from '../assets/broilersfinisher.png'
-import sowAndWeanerStarterImage from '../assets/sow&weanerstarter.png'
+import sowAndWeanerStarterImage from '../assets/sow1.jpeg'
 import pigFinisherImage from '../assets/pigfinisher.png'
 import dogMealImage from '../assets/dogmeal.png'
 import machRabbitImage from '../assets/machrabbit.png'
@@ -12,7 +12,7 @@ import machSamakiImage from '../assets/machsamaki.png'
 import sheepAndGoatImage from '../assets/sheepandgoatcomplete.png'
 
 const productImages = {
-  'dairy-meal-high-yield': dairyMealImage,
+  'dairy-meal-high-yield': dairyHighYieldImage,
   'layers-mash-complete-meal': layersMashImage,
   'growers-mash': growersMashImage,
   'chick-mash': chickMashImage,
